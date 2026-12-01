@@ -15,7 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="canonical" href="https://lockwood-media.pages.dev/">
 <!--
   Store links: Payhip and Gumroad are live. Etsy stays a reserved card until its URL exists.
@@ -29,6 +30,7 @@
   "url": "https://lockwood-media.pages.dev/",
   "description": "Publisher of printable activity workbooks, busy books, ebooks and printable games for kids.",
   "founder": { "@type": "Person", "name": "Roger Lockwood" },
+  "logo": "https://lockwood-media.pages.dev/assets/img/lockwood-logo.png",
   "sameAs": [
     "https://www.facebook.com/profile.php?id=61596689445176",
     "https://www.instagram.com/rogerlockwood.online",
@@ -93,8 +95,8 @@ a:hover{color:var(--coral-deep)}
 .wrap{max-width:var(--container);margin:0 auto;padding-inline:var(--gutter)}
 .nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--paper-edge)}
 .nav-inner{display:flex;align-items:center;gap:28px;min-height:74px}
-.wordmark{display:flex;align-items:baseline;gap:8px;font:800 20px/1 var(--font-display);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.wordmark small{font:700 12px/1 var(--font-body);color:var(--ink-soft)}
+.wordmark{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+.brand-logo{height:clamp(42px,4vw,54px);width:auto}
 .nav-links{display:flex;align-items:center;gap:24px;margin-left:auto;font-weight:500}
 .nav-links a{text-decoration:none}
 .nav-cta{margin-left:8px}
@@ -224,8 +226,8 @@ a.store-card:hover{transform:translateY(-5px);box-shadow:8px 13px 0 var(--shadow
 
 .footer{background:var(--ink);color:var(--paper);padding-block:52px 36px}
 .footer-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--col-gap);align-items:start}
-.footer .wordmark{color:var(--paper)}
-.footer .wordmark small{color:color-mix(in srgb,var(--paper) 55%,transparent)}
+.footer-brand{display:inline-flex;align-items:center;background:var(--paper);border-radius:14px;padding:12px 16px;text-decoration:none}
+.footer-brand img{height:44px;width:auto;display:block}
 .footer p{color:color-mix(in srgb,var(--paper) 64%,transparent);max-width:44ch;margin:16px 0 0;font-size:15px}
 .footer-links{display:flex;flex-wrap:wrap;gap:16px;justify-content:flex-end;font-size:15px}
 .footer-links a{text-decoration:none}
@@ -282,7 +284,7 @@ a.store-card:hover{transform:translateY(-5px);box-shadow:8px 13px 0 var(--shadow
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="wordmark" href="/">Lockwood<small>Media</small></a>
+    <a class="wordmark" href="/" aria-label="Lockwood Media home"><img class="brand-logo" src="assets/img/lockwood-logo.webp" width="1615" height="556" alt="Lockwood Media"></a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#books">Books</a>
       <a href="#how">How it works</a>
@@ -588,7 +590,7 @@ a.store-card:hover{transform:translateY(-5px);box-shadow:8px 13px 0 var(--shadow
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <a class="wordmark" href="/">Lockwood<small>Media</small></a>
+        <a class="footer-brand" href="/" aria-label="Lockwood Media home"><img src="assets/img/lockwood-logo.webp" width="1615" height="556" alt="Lockwood Media"></a>
         <p>Printable activity books and quiet-time pages for kids. Written and assembled by Roger Lockwood.</p>
       </div>
       <nav class="footer-links" aria-label="Footer">
