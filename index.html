@@ -40,6 +40,24 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "The Calm Within",
+  "alternateName": "The Calm Within: Parenting with Patience and Compassion in Autism Care",
+  "author": [
+    { "@type": "Person", "name": "Roger Lockwood" },
+    { "@type": "Person", "name": "Julie Lockwood" }
+  ],
+  "publisher": { "@type": "Organization", "name": "Lockwood Media" },
+  "bookFormat": "https://schema.org/EBook",
+  "numberOfPages": 146,
+  "inLanguage": "en",
+  "description": "A 146-page guide to parenting with patience and compassion in autism care, with four printable forms. EPUB and PDF.",
+  "url": "https://lockwood-media.pages.dev/#books"
+}
+</script>
 <style>
 /* Hallmark · v2.0.0 · theme: paper-table (custom derivation) · genre: playful
    Critique: warm paper ground, navy ink, one sun-yellow signal and one coral action; the scene carries the first screen; type stays chunky and quiet everywhere else. */
@@ -178,7 +196,7 @@ a.book:active,a.social:active,a.store-card:active{transform:scale(.99)}
 .shelf::before{content:"";position:absolute;inset:0;background:radial-gradient(var(--shadow-ink) 1.4px,transparent 1.5px);background-size:26px 26px;opacity:.55;pointer-events:none}
 .shelf .section-head{position:relative}
 .shelf .section-head p{color:color-mix(in srgb,var(--paper) 72%,transparent)}
-.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--col-gap);position:relative;align-items:start}
+.books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--col-gap);position:relative;align-items:start}
 .book{display:flex;flex-direction:column;gap:16px;text-decoration:none;color:inherit;transition:transform .22s ease}
 .book:hover{transform:translateY(-8px)}
 .book-cover{position:relative;border-radius:10px 14px 14px 10px;overflow:hidden;box-shadow:10px 12px 0 var(--shadow-card),0 24px 40px var(--shadow-card-deep);background:var(--paper)}
@@ -258,7 +276,6 @@ a.store-card:hover{transform:translateY(-5px);box-shadow:8px 13px 0 var(--shadow
   .store-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .section-head{grid-template-columns:1fr}
   .books{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .book:last-child{grid-column:1/-1;max-width:50%}
 }
 @media (max-width:720px){
   .nav-links{display:none}
@@ -268,7 +285,6 @@ a.store-card:hover{transform:translateY(-5px);box-shadow:8px 13px 0 var(--shadow
   .hero-copy h1{font-size:clamp(44px,12vw,64px)}
   .hero-actions .btn{flex:1 1 auto}
   .families,.social-grid,.books,.store-grid,.steps,.footer-grid{grid-template-columns:minmax(0,1fr)}
-  .book:last-child{max-width:none}
   .footer-links{justify-content:flex-start}
   .ribbon-track span{font-size:12px}
   .scene{max-width:430px}
@@ -465,7 +481,7 @@ a.store-card:hover{transform:translateY(-5px);box-shadow:8px 13px 0 var(--shadow
     <div class="wrap">
       <div class="section-head">
         <h2 id="books-title">On the shelf.</h2>
-        <p>Three to start with. Every book is a print-ready PDF, built one page at a time.</p>
+        <p>Four to start with. Every title is a digital download, built to be used.</p>
       </div>
       <div class="books">
         <a class="book" href="https://payhip.com/lockwood">
@@ -483,9 +499,14 @@ a.store-card:hover{transform:translateY(-5px);box-shadow:8px 13px 0 var(--shadow
           <h3>Christmas Party Games <span class="sub">Party set</span></h3>
           <p>24 pages, ages 8 and up. Fifteen games with rules, answer keys and score sheets for 2 to 12 players.</p>
         </a>
+        <a class="book" href="https://payhip.com/lockwood">
+          <div class="book-cover"><img src="assets/img/calm-within.webp" width="900" height="1165" alt="Cover of The Calm Within"></div>
+          <h3>The Calm Within <span class="sub">Autism care guide</span></h3>
+          <p>146 pages by Roger and Julie Lockwood. Parenting with patience and compassion in autism care, with four printable forms. EPUB and PDF.</p>
+        </a>
       </div>
       <div class="shelf-cta">
-        <a class="btn btn-primary" href="https://payhip.com/lockwood">Browse all books</a>
+        <a class="btn btn-primary" href="https://payhip.com/lockwood">Shop all books on Payhip</a>
         <p class="shelf-note">Prices and availability are on the store.</p>
       </div>
     </div>

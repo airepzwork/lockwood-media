@@ -17,6 +17,12 @@ npx -y wrangler@4 pages deploy . --project-name=lockwood-media --branch=main
 
 GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lockwood-media/>. The canonical URL points at `lockwood-media.pages.dev`.
 
+## Titles
+
+- My Big Activity Workbook — Expanded Edition (60pp) and Starter Edition (28pp)
+- Christmas Party Games (24pp)
+- The Calm Within (146pp, EPUB + PDF), by Roger and Julie Lockwood
+
 ## Links
 
 Stores: [Payhip](https://payhip.com/lockwood) · [Gumroad](https://lockwoodmedia.gumroad.com)
