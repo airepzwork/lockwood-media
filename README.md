@@ -19,13 +19,17 @@ GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lo
 
 ## Titles
 
-- My Big Activity Workbook — Expanded Edition (60pp) and Starter Edition (28pp)
-- Christmas Party Games (24pp)
-- The Calm Within (146pp, EPUB + PDF), by Roger and Julie Lockwood
+- My Big Activity Workbook — Expanded Edition (60pp), $7.99: [Payhip](https://payhip.com/b/K2gd9) · [Gumroad](https://lockwoodmedia.gumroad.com/l/lqdrnc)
+- My Big Activity Workbook — Starter Edition (28pp), $5.99: [Payhip](https://payhip.com/b/rJiag) · [Gumroad](https://lockwoodmedia.gumroad.com/l/oykkdd)
+- Christmas Party Games (24pp), $6.99: [Payhip](https://payhip.com/b/SEezq) · [Gumroad](https://lockwoodmedia.gumroad.com/l/gsisny)
+- The Calm Within (146pp, EPUB + PDF), $9.99: [Payhip](https://payhip.com/b/LKOuq) · [Gumroad](https://lockwoodmedia.gumroad.com/l/vtczwe)
+- The Calm Within paperback, $15.99: [Amazon](https://www.amazon.com/dp/B0HV6NDYQH)
 
 ## Links
 
 Stores: [Payhip](https://payhip.com/lockwood) · [Gumroad](https://lockwoodmedia.gumroad.com)
+
+Primary store: Payhip. Seiju's 2026-12-09 margin check puts Payhip ~$0.55–0.59 ahead per direct card sale at every catalog price.
 
 Socials: [Facebook](https://www.facebook.com/profile.php?id=61596689445176) · [Instagram](https://www.instagram.com/rogerlockwood.online) · [Threads](https://www.threads.com/@rogerlockwood.online) · [TikTok](https://www.tiktok.com/@rogerlockwood.online) · [YouTube](https://www.youtube.com/@lockwoodmedia)
 
