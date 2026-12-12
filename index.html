@@ -113,7 +113,6 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   padding: 24px 20px; text-align: center;
 }
 .hero-panel .pip { width: 168px; margin: 0 auto 12px; transform: rotate(-3deg); }
-.hero-copy h1 { font-size: 34px; }
 .standfirst { margin: 12px auto 0; max-width: 34ch; }
 .hero-actions { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
 .cta {
@@ -133,8 +132,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   padding: 20px 16px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center;
 }
 .chip svg { width: 40px; height: 40px; }
-.chip h3 { font-size: 20px; }
-.chip p { margin: 0; font-size: 15px; line-height: 1.45; }
+.chip p { margin: 0; font-size: 16px; line-height: 1.45; }
 .pencil-row { display: flex; justify-content: center; margin-top: 20px; }
 .pencil { width: 56px; transform-origin: 50% 50%; }
 .js .pencil.wiggle { animation: wiggle 1.8s cubic-bezier(.4,.1,.4,1) 2; }
@@ -154,8 +152,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
 .cover:hover { transform: translateY(-6px) rotate(-1.5deg); box-shadow: 0 8px 0 var(--navy); }
 .cover img { width: 100%; height: auto; }
 .book-info { margin-top: 12px; }
-.book-info h3 { font-size: 20px; }
-.sub { display: block; font-size: 15px; font-weight: 400; }
+.sub { display: block; font-size: 16px; font-weight: 400; }
 .book-meta { font-size: 16px; font-weight: 700; margin: 4px 0 6px; }
 .book-links { margin: 6px 0 0; }
 .book-links a { font-weight: 700; }
@@ -166,23 +163,30 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   background: var(--cream); border: 2.5px solid var(--navy); border-radius: 14px;
   padding: 20px; text-decoration: none; color: var(--navy); display: block;
 }
-.store-card h3 { font-size: 20px; }
 .store-card p { margin: 4px 0 0; }
 
 /* paperbacks */
 .paperback-feature { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 20px; }
 .paperback-feature img { width: 200px; border: 2.5px solid var(--navy); border-radius: 8px; }
-.paperback-feature h3 { font-size: 20px; }
 .ghost-btn {
   display: inline-block; border: 2.5px solid var(--navy); border-radius: 999px;
   padding: 10px 20px; font-family: 'Baloo 2', 'Karla', sans-serif; font-weight: 700; font-size: 16px;
   color: var(--brick); text-decoration: none; margin-top: 8px;
 }
 
+.kdp-label {
+  display: inline-block; margin: 10px 0 0;
+  background: var(--yellow); color: var(--navy); border: 2.5px solid var(--navy);
+  border-radius: 999px; padding: 4px 12px;
+  font-family: 'Karla', sans-serif; font-weight: 700; font-size: 16px;
+  letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.2;
+}
+.kdp-next { margin: 20px 0 0; font-size: 16px; }
+
 /* how — full-bleed navy band */
 .how { background: var(--navy); border-block: 2.5px solid var(--navy); }
 .how .wrap { padding-inline: 20px; }
-.how h2, .how h3, .how p, .how .step-num { color: var(--cream); }
+.how h2, .how h3, .how p { color: var(--cream); }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 24px; }
 .step { display: flex; gap: 14px; align-items: flex-start; }
 .step-num {
@@ -202,7 +206,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
 }
 .socials-list .platform { font-family: 'Baloo 2', 'Karla', sans-serif; font-weight: 700; display: block; }
 .socials-list li { min-width: 0; }
-.socials-list .handle { font-size: 15px; overflow-wrap: anywhere; }
+.socials-list .handle { font-size: 16px; overflow-wrap: anywhere; }
 
 /* footer — navy */
 .footer { background: var(--navy); border-top: 2.5px solid var(--navy); padding-block: 40px; }
@@ -210,7 +214,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
 .footer .wordmark img { width: 140px; }
 .footer-links { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
 .footer-links a { color: var(--cream); }
-.footer-bottom { margin-top: 24px; font-size: 15px; }
+.footer-bottom { margin-top: 24px; font-size: 16px; }
 
 /* hero reveal */
 .js .hero-panel { animation: hero-reveal 320ms cubic-bezier(.2,.8,.3,1); }
@@ -383,12 +387,14 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
         <img src="assets/img/calm-within.webp" width="900" height="1165" alt="Paperback cover of The Calm Within" loading="lazy">
         <div>
           <h3>The Calm Within</h3>
+          <span class="kdp-label">Amazon KDP paperback</span>
           <p>146 pages. 6 by 9 inches. A guide to autism care.</p>
           <p>Paperback <strong>$15.99</strong></p>
           <p><a class="ghost-btn" href="https://www.amazon.com/dp/B0HV6NDYQH" target="_blank" rel="noopener">Buy on Amazon</a></p>
           <p>Also on Kindle: <a href="https://www.amazon.com/dp/B0HV6N5JRZ" target="_blank" rel="noopener">Kindle edition</a>.</p>
         </div>
       </div>
+      <p class="kdp-next">More paperbacks are in preparation.</p>
     </div>
   </section>
 
