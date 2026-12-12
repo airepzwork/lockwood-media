@@ -96,11 +96,9 @@ h3 { font-size: 20px; line-height: 1.25; margin-bottom: 8px; }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--ink); }
-p a, li a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-p { max-width: 64ch; }
 
-.wrap { max-width: calc(1240px + 40px); margin-inline: auto; padding-inline: 20px; }
+.wrap { max-width: 1240px; margin-inline: auto; padding-inline: 20px; }
 section { padding-block: 56px; }
 
 /* skip link */
@@ -126,7 +124,7 @@ section { padding-block: 56px; }
   text-transform: uppercase; color: var(--muted); margin: 0 0 16px;
 }
 .accent-rule { width: 48px; height: 2px; background: var(--accent); margin: 20px 0 0; }
-.standfirst { max-width: 34ch; margin: 0; color: var(--ink); }
+.standfirst { max-width: 34ch; margin: 0; color: var(--ink); font-size: 17px; }
 .categories { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .categories li { font-size: 14px; color: var(--muted); }
 .categories li + li::before { content: "·"; margin-right: 20px; color: var(--rule); }
@@ -149,7 +147,7 @@ section { padding-block: 56px; }
 .book-info h3 { font-size: 20px; }
 .sub { display: block; font-size: 14px; font-weight: 400; color: var(--muted); margin-top: 2px; }
 .book-meta { font-size: 14px; color: var(--muted); margin: 4px 0 8px; }
-.book-desc { margin: 0 0 10px; }
+.book-desc { font-size: 16px; margin: 0 0 10px; }
 .book-links { font-size: 14px; margin: 0; }
 
 /* shelf reveal (JS only) */
@@ -169,8 +167,7 @@ section { padding-block: 56px; }
 .store-list a { font-weight: 600; }
 
 /* paperbacks */
-.paperback-feature { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 24px; }
-.paperback-feature img { width: 180px; max-width: 100%; }
+.paperback-feature { display: grid; grid-template-columns: 200px 1fr; gap: 24px; margin-top: 24px; align-items: start; }
 .paperback-feature img { border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(23,19,15,.10), 0 1px 2px rgba(23,19,15,.08), 0 8px 20px rgba(23,19,15,.07); }
 .paperback-feature h3 { font-size: 20px; }
 
@@ -185,7 +182,6 @@ section { padding-block: 56px; }
 /* socials */
 .social-list { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .social-list a { font-size: 16px; }
-.social-list .handle { color: var(--muted); font-size: 14px; margin-left: 8px; }
 
 /* footer */
 .footer { border-top: 1px solid var(--rule); padding-block: 48px; }
@@ -207,11 +203,10 @@ section { padding-block: 56px; }
   body { font-size: 17px; }
   h1 { font-size: 60px; }
   h2 { font-size: 36px; }
-  .wrap { max-width: calc(1240px + 80px); padding-inline: 40px; }
+  .wrap { padding-inline: 40px; }
   section { padding-block: 72px; }
   .books { gap: 40px 24px; }
   .standfirst { max-width: 46ch; }
-  .paperback-feature { grid-template-columns: 200px 1fr; align-items: start; }
   .book-info h3 { font-size: 20px; }
 }
 
@@ -220,7 +215,7 @@ section { padding-block: 56px; }
   h1 { font-size: 72px; }
   h2 { font-size: 40px; }
   h3 { font-size: 22px; }
-  .wrap { max-width: calc(1240px + 128px); padding-inline: 64px; }
+  .wrap { padding-inline: 64px; }
   section { padding-block: 88px; }
   .lead-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 32px; align-items: end; }
   .lead-copy { grid-column: 1 / 8; }
@@ -374,11 +369,11 @@ section { padding-block: 56px; }
       <h2 id="socials-title">Follow along.</h2>
       <p class="standfirst">New pages, works in progress and the occasional pencil disaster.</p>
       <ul class="social-list">
-        <li><a href="https://www.youtube.com/@lockwoodmedia" target="_blank" rel="me noopener">YouTube <span class="handle">@lockwoodmedia</span></a></li>
-        <li><a href="https://www.tiktok.com/@rogerlockwood.online" target="_blank" rel="me noopener">TikTok <span class="handle">@rogerlockwood.online</span></a></li>
-        <li><a href="https://www.threads.com/@rogerlockwood.online" target="_blank" rel="me noopener">Threads <span class="handle">@rogerlockwood.online</span></a></li>
-        <li><a href="https://www.instagram.com/rogerlockwood.online" target="_blank" rel="me noopener">Instagram <span class="handle">@rogerlockwood.online</span></a></li>
-        <li><a href="https://www.facebook.com/profile.php?id=61596689445176" target="_blank" rel="me noopener">Facebook <span class="handle">Roger Lockwood</span></a></li>
+        <li><a href="https://www.youtube.com/@lockwoodmedia" target="_blank" rel="me noopener">YouTube</a></li>
+        <li><a href="https://www.tiktok.com/@rogerlockwood.online" target="_blank" rel="me noopener">TikTok</a></li>
+        <li><a href="https://www.threads.com/@rogerlockwood.online" target="_blank" rel="me noopener">Threads</a></li>
+        <li><a href="https://www.instagram.com/rogerlockwood.online" target="_blank" rel="me noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61596689445176" target="_blank" rel="me noopener">Facebook</a></li>
       </ul>
     </div>
   </section>
