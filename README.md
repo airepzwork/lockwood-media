@@ -2,7 +2,7 @@
 
 Lockwood Media — publisher site and privacy policy.
 
-Production: <https://lockwood-media.pages.dev/>
+Production: <https://lockwoodmedia.rocks/>
 
 ## Hosting
 
@@ -15,7 +15,7 @@ Deploy from a clean copy of the site files:
 npx -y wrangler@4 pages deploy . --project-name=lockwood-media --branch=main
 ```
 
-GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lockwood-media/>. The canonical URL points at `lockwood-media.pages.dev`.
+GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lockwood-media/>. The canonical URL points at `lockwoodmedia.rocks`; the Cloudflare Pages mirror stays at `lockwood-media.pages.dev`.
 
 ## Titles
 
