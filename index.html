@@ -163,7 +163,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   line-height: 1; -webkit-tap-highlight-color: transparent;
   transition: transform 160ms cubic-bezier(.2,.8,.3,1);
 }
-.pencil-btn:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 3px; border-radius: 10px; }
+.pencil-btn:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 3px; border-radius: 10px; text-decoration: none; }
 .pencil-body {
   position: relative; display: inline-flex; align-items: center; gap: 4px;
   height: 44px; width: 126px; padding: 0 4px 0 19px;
@@ -178,15 +178,15 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
 }
 .pencil-mark { width: 20px; height: 20px; flex: none; display: block; border-radius: 50%; }
 .pencil-mark.payhip { border-radius: 4px; }
-.pencil-label { white-space: nowrap; }
+.pencil-label { white-space: nowrap; text-decoration: none; }
 .pencil-tip { width: 20px; height: 44px; flex: none; display: block; }
 .pencil-tip svg { display: block; width: 20px; height: 44px; }
 .pencil-tip .tip-wood { fill: var(--cream); stroke: var(--navy); stroke-width: 2.5; stroke-linejoin: round; }
 .pencil-tip .tip-lead { fill: var(--navy); }
-.pencil-btn:hover { transform: translateX(3px); }
-.pencil-btn:hover .pencil-body { box-shadow: 4px 2px 0 var(--navy); }
-.pencil-btn:active { transform: translateX(1px); }
-.pencil-btn:active .pencil-body { box-shadow: 2px 1px 0 var(--navy); }
+.pencil-btn:hover { transform: translateX(3px); text-decoration: none; }
+.pencil-btn:hover .pencil-body { box-shadow: 0 2px 0 var(--navy); }
+.pencil-btn:active { transform: translateX(1px); text-decoration: none; }
+.pencil-btn:active .pencil-body { box-shadow: 0 2px 0 var(--navy); }
 .book-desc { font-size: 16px; margin: 4px 0 0; }
 .shelf-note { margin: 20px 0 0; font-size: 16px; }
 
