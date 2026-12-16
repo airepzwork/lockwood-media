@@ -154,8 +154,39 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
 .book-info { margin-top: 12px; }
 .sub { display: block; font-size: 16px; font-weight: 400; }
 .book-meta { font-size: 16px; font-weight: 700; margin: 4px 0 6px; }
-.book-links { margin: 6px 0 0; }
-.book-links a { font-weight: 700; }
+/* shelf store buttons — pencil-shaped (DEV-35) */
+.book-links { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; margin: 10px 0 0; }
+.pencil-btn {
+  display: inline-flex; align-items: stretch; width: 146px; height: 44px;
+  text-decoration: none; color: var(--navy);
+  font-family: 'Baloo 2', 'Karla', sans-serif; font-weight: 700; font-size: 16px;
+  line-height: 1; -webkit-tap-highlight-color: transparent;
+  transition: transform 160ms cubic-bezier(.2,.8,.3,1);
+}
+.pencil-btn:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 3px; border-radius: 10px; }
+.pencil-body {
+  position: relative; display: inline-flex; align-items: center; gap: 4px;
+  height: 44px; width: 126px; padding: 0 4px 0 19px;
+  background: var(--yellow); border: 2.5px solid var(--navy); border-right: 0;
+  border-radius: 10px 0 0 10px; overflow: hidden;
+  box-shadow: 0 2px 0 var(--navy);
+  transition: box-shadow 160ms cubic-bezier(.2,.8,.3,1);
+}
+.pencil-body::before {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 15px;
+  background: var(--brick); border-right: 2.5px solid var(--navy);
+}
+.pencil-mark { width: 20px; height: 20px; flex: none; display: block; border-radius: 50%; }
+.pencil-mark.payhip { border-radius: 4px; }
+.pencil-label { white-space: nowrap; }
+.pencil-tip { width: 20px; height: 44px; flex: none; display: block; }
+.pencil-tip svg { display: block; width: 20px; height: 44px; }
+.pencil-tip .tip-wood { fill: var(--cream); stroke: var(--navy); stroke-width: 2.5; stroke-linejoin: round; }
+.pencil-tip .tip-lead { fill: var(--navy); }
+.pencil-btn:hover { transform: translateX(3px); }
+.pencil-btn:hover .pencil-body { box-shadow: 4px 2px 0 var(--navy); }
+.pencil-btn:active { transform: translateX(1px); }
+.pencil-btn:active .pencil-body { box-shadow: 2px 1px 0 var(--navy); }
 .book-desc { font-size: 16px; margin: 4px 0 0; }
 .shelf-note { margin: 20px 0 0; font-size: 16px; }
 
@@ -227,6 +258,8 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   .js .hero-panel { animation: none; }
   .js .pencil.wiggle { animation: none; }
   .cover, .cover:hover { transition: none; transform: none; }
+  .pencil-btn, .pencil-btn:hover, .pencil-btn:active { transition: none; transform: none; }
+  .pencil-btn:hover .pencil-body, .pencil-btn:active .pencil-body { box-shadow: 0 2px 0 var(--navy); }
 }
 
 /* breakpoints */
@@ -336,7 +369,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
             <h3>My Big Activity Workbook <span class="sub">Expanded edition</span></h3>
             <p class="book-meta">60 pages · $7.99</p>
             <p class="book-desc">Ages 3 to 6. Tracing, letters, numbers, mazes and matching.</p>
-            <p class="book-links"><a href="https://lockwoodmedia.gumroad.com/l/lqdrnc" target="_blank" rel="noopener">Gumroad</a> · <a href="https://payhip.com/b/K2gd9" target="_blank" rel="noopener">Payhip</a></p>
+            <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/lqdrnc" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/K2gd9" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
           </div>
         </article>
         <article class="book">
@@ -345,7 +378,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
             <h3>My Big Activity Workbook <span class="sub">Starter edition</span></h3>
             <p class="book-meta">28 pages · $5.99</p>
             <p class="book-desc">Ages 3 to 6. The same skills, fewer pages to print.</p>
-            <p class="book-links"><a href="https://lockwoodmedia.gumroad.com/l/oykkdd" target="_blank" rel="noopener">Gumroad</a> · <a href="https://payhip.com/b/rJiag" target="_blank" rel="noopener">Payhip</a></p>
+            <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/oykkdd" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/rJiag" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
           </div>
         </article>
         <article class="book">
@@ -354,7 +387,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
             <h3>Christmas Party Games <span class="sub">Party set</span></h3>
             <p class="book-meta">24 pages · $6.99</p>
             <p class="book-desc">Ages 8 and up. Fifteen games with rules, answer keys and score sheets.</p>
-            <p class="book-links"><a href="https://lockwoodmedia.gumroad.com/l/gsisny" target="_blank" rel="noopener">Gumroad</a> · <a href="https://payhip.com/b/SEezq" target="_blank" rel="noopener">Payhip</a></p>
+            <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/gsisny" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/SEezq" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
           </div>
         </article>
         <article class="book">
@@ -363,7 +396,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
             <h3>The Calm Within <span class="sub">Autism care guide</span></h3>
             <p class="book-meta">146 pages · $9.99</p>
             <p class="book-desc">By Roger and Julie Lockwood. Four printable forms. EPUB and PDF.</p>
-            <p class="book-links"><a href="https://lockwoodmedia.gumroad.com/l/vtczwe" target="_blank" rel="noopener">Gumroad</a> · <a href="https://payhip.com/b/LKOuq" target="_blank" rel="noopener">Payhip</a></p>
+            <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/vtczwe" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/LKOuq" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
           </div>
         </article>
         <article class="book">
@@ -372,7 +405,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
             <h3>Large Print Word Search for Adults <span class="sub">100 puzzles</span></h3>
             <p class="book-meta">138 pages · $4.99</p>
             <p class="book-desc">15×15 grids, 22pt letters, 10 themed chapters.</p>
-            <p class="book-links"><a href="https://lockwoodmedia.gumroad.com/l/nqwwfg" target="_blank" rel="noopener">Gumroad</a> · <a href="https://payhip.com/b/rqb60" target="_blank" rel="noopener">Payhip</a></p>
+            <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/nqwwfg" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/rqb60" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
           </div>
         </article>
         <article class="book">
@@ -381,7 +414,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
             <h3>Large Print Word Search for Seniors <span class="sub">100 puzzles</span></h3>
             <p class="book-meta">138 pages · $4.99</p>
             <p class="book-desc">15×15 grids, 20pt letters, 10 chapters — Nostalgia, Kitchen, Garden, Travel, Animals and more.</p>
-            <p class="book-links"><a href="https://lockwoodmedia.gumroad.com/l/lmwoe" target="_blank" rel="noopener">Gumroad</a> · <a href="https://payhip.com/b/YhDyq" target="_blank" rel="noopener">Payhip</a></p>
+            <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/lmwoe" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/YhDyq" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
           </div>
         </article>
       </div>
