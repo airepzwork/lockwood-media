@@ -212,6 +212,13 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
 .book-title-link {
   color: inherit; font: inherit; text-decoration: none;
 }
+.book-title-link:hover {
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px;
+}
+.book-title-link:focus-visible {
+  outline: 2.5px solid var(--navy); outline-offset: 3px; border-radius: 3px;
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px;
+}
 .book:target .cover { outline: 3px solid var(--brick); outline-offset: 3px; }
 
 /* look inside (DEV-38) */
