@@ -288,13 +288,25 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   #look-image { max-height: 50dvh; }
 }
 
-/* stores — sticker cards */
+/* stores — compact store cards (DEV-40) */
 .store-list { display: grid; grid-template-columns: 1fr; gap: 16px; }
 .store-card {
-  background: var(--cream); border: 2.5px solid var(--navy); border-radius: 14px;
-  padding: 20px; text-decoration: none; color: var(--navy); display: block;
+  display: flex; align-items: center; gap: 14px;
+  min-height: 80px; padding: 14px 16px;
+  background: var(--cream); color: var(--navy);
+  border: 2.5px solid var(--navy); border-radius: 14px;
+  box-shadow: 0 2px 0 var(--navy);
+  text-decoration: none;
 }
-.store-card p { margin: 4px 0 0; }
+.store-card:hover { background: var(--yellow); }
+.store-card:active { box-shadow: 0 0 0 var(--navy); }
+.store-card:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 3px; border-radius: 14px; }
+.store-mark { width: 48px; height: 48px; flex: none; display: block; border-radius: 50%; }
+.store-mark.payhip { border-radius: 4px; }
+.store-text { flex: 1 1 auto; min-width: 0; }
+.store-name { display: block; font-family: 'Baloo 2', 'Karla', sans-serif; font-weight: 700; font-size: 20px; line-height: 1.2; }
+.store-line { display: block; font-size: 16px; line-height: 1.35; margin-top: 2px; }
+.store-go { flex: none; font-family: 'Karla', sans-serif; font-weight: 700; font-size: 20px; line-height: 1; }
 
 /* paperbacks */
 .paperback-feature { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 20px; }
@@ -395,6 +407,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   .footer-brand { grid-column: 1 / -1; }
   .look-strip { grid-template-columns: repeat(3, 1fr); }
   .band-title { font-size: 26px; }
+  .store-list { grid-template-columns: repeat(2, 1fr); gap: 24px; }
 }
 
 @media (min-width: 1440px) {
@@ -409,7 +422,6 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   .hero-copy { grid-column: 1 / 8; grid-row: 1 / 3; }
   .chips { grid-template-columns: repeat(4, 1fr); }
   .books { grid-template-columns: repeat(4, 1fr); gap: 48px 32px; }
-  .store-list { grid-template-columns: repeat(3, 1fr); }
   .steps { grid-template-columns: repeat(3, 1fr); }
   .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
   .footer-brand { grid-column: auto; }
@@ -599,12 +611,14 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
       <h2 id="stores-title">Where to buy.</h2>
       <div class="store-list">
         <a class="store-card" href="https://lockwoodmedia.gumroad.com" target="_blank" rel="noopener">
-          <h3>Gumroad</h3>
-          <p>Instant downloads, no account needed.</p>
+          <img class="store-mark" src="assets/img/gumroad-mark.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <span class="store-text"><span class="store-name">Gumroad</span><span class="store-line">Instant downloads</span></span>
+          <span class="store-go" aria-hidden="true">→</span>
         </a>
         <a class="store-card" href="https://payhip.com/lockwood" target="_blank" rel="noopener">
-          <h3>Payhip</h3>
-          <p>The same books, a second checkout.</p>
+          <img class="store-mark payhip" src="assets/img/payhip-mark.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <span class="store-text"><span class="store-name">Payhip</span><span class="store-line">A second checkout</span></span>
+          <span class="store-go" aria-hidden="true">→</span>
         </a>
       </div>
     </div>
