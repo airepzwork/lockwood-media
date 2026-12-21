@@ -24,6 +24,7 @@ GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lo
 - Christmas Party Games (24pp), $6.99: [Payhip](https://payhip.com/b/SEezq) · [Gumroad](https://lockwoodmedia.gumroad.com/l/gsisny)
 - The Calm Within (146pp, EPUB + PDF), $9.99: [Payhip](https://payhip.com/b/LKOuq) · [Gumroad](https://lockwoodmedia.gumroad.com/l/vtczwe)
 - The Calm Within paperback, $15.99: [Amazon](https://www.amazon.com/dp/B0HV6NDYQH)
+- Marisol's Sock Parade (32pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/bcsctxj)
 
 ## Links
 
