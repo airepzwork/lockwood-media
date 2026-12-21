@@ -747,6 +747,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   var thumbs = document.getElementById('look-thumbs');
   var err = document.getElementById('look-error');
   var controls = dlg.querySelector('.look-controls');
+  var closeBtn = dlg.querySelector('.look-close');
   var pages = [], idx = 0, opener = null;
 
   function render(i) {
@@ -757,8 +758,11 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
     if (p.w) { img.width = p.w; } if (p.h) { img.height = p.h; }
     caption.textContent = p.caption;
     count.textContent = (i + 1) + ' of ' + pages.length;
+    var active = document.activeElement;
     prev.disabled = i === 0;
     next.disabled = i === pages.length - 1;
+    if (active === prev && prev.disabled) { (next.disabled ? closeBtn : next).focus(); }
+    else if (active === next && next.disabled) { (prev.disabled ? closeBtn : prev).focus(); }
     Array.prototype.forEach.call(thumbs.children, function (b, j) {
       if (j === i) { b.setAttribute('aria-current', 'true'); } else { b.removeAttribute('aria-current'); }
     });
