@@ -27,6 +27,7 @@ GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lo
 - Marisol's Sock Parade (32pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/bcsctxj)
 - The Paper Boat's Big Journey (24pp, PDF), $3.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/jacqit)
 - The Cat Who Dreamed of a Mane (32pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/uthnyv)
+- The Great Backseat Debate (64pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/hnvhv)
 
 ## Links
 
