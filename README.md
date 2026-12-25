@@ -29,6 +29,7 @@ GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lo
 - The Cat Who Dreamed of a Mane (32pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/uthnyv)
 - The Great Backseat Debate (64pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/hnvhv)
 - The Big Book of Tiny Jobs (48pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/ztuded)
+- Mazes for the Very Bored (56pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/lwfgen)
 
 ## Links
 
