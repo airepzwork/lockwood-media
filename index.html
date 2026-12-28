@@ -307,8 +307,11 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
 .store-go { flex: none; font-family: 'Karla', sans-serif; font-weight: 700; font-size: 20px; line-height: 1; }
 
 /* paperbacks */
-.paperback-feature { display: grid; grid-template-columns: 1fr; gap: 20px; margin-top: 20px; }
-.paperback-feature img { width: 200px; border: 2.5px solid var(--navy); border-radius: 8px; }
+.paperbacks-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 20px; }
+.paperback-card { display: flex; flex-direction: column; }
+.paperback-card img { width: 200px; max-width: 100%; border: 2.5px solid var(--navy); border-radius: 8px; }
+.paperback-card h3 { margin: 14px 0 0; }
+.paperback-card p { margin: 8px 0 0; }
 .ghost-btn {
   display: inline-block; border: 2.5px solid var(--navy); border-radius: 999px;
   padding: 10px 20px; font-family: 'Baloo 2', 'Karla', sans-serif; font-weight: 700; font-size: 16px;
@@ -397,7 +400,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   .hero-panel { border-radius: 40px; padding: 40px; }
   .chips { gap: 24px; }
   .books { gap: 40px 24px; }
-  .paperback-feature { grid-template-columns: 200px 1fr; align-items: start; }
+  .paperbacks-grid { grid-template-columns: repeat(2, 1fr); }
   .socials-list { gap: 12px; }
   .social-link { width: 64px; height: 64px; }
   .social-icon { width: 32px; height: 32px; }
@@ -424,6 +427,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
   .footer-grid { grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; }
   .footer-brand { grid-column: auto; }
   .band-title { font-size: 28px; }
+  .paperbacks-grid { grid-template-columns: repeat(5, 1fr); }
 }
 </style>
 </head>
@@ -581,7 +585,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
               <p class="book-meta">56 pages · $4.99</p>
               <p class="book-desc">Ages 7 to 10. 44 pencil mazes in three levels — Easy, Tricky and Expert — with loops, trap alleys and nine joke mazes.</p>
               <div class="book-actions">
-                <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/lwfgen" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
+                <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/lwfgen" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/c4IWU" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
               </div>
             </div>
           </article>
@@ -614,7 +618,7 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
               <p class="book-meta">64 pages · $4.99</p>
               <p class="book-desc">Ages 7 to 10. 54 rounds of four statements — one true, three lies — about snacks, pets and planets, with a solo mode and Write Your Own templates.</p>
               <div class="book-actions">
-                <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/qtxzsc" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
+                <p class="book-links"><a class="pencil-btn" href="https://lockwoodmedia.gumroad.com/l/qtxzsc" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark" src="assets/img/gumroad-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Gumroad</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a><a class="pencil-btn" href="https://payhip.com/b/Fuh3I" target="_blank" rel="noopener"><span class="pencil-body"><img class="pencil-mark payhip" src="assets/img/payhip-mark.webp" width="20" height="20" alt="" aria-hidden="true"><span class="pencil-label">Payhip</span></span><span class="pencil-tip" aria-hidden="true"><svg viewBox="0 0 20 44" width="20" height="44" focusable="false"><path class="tip-wood" d="M1.25 2.5 18.75 22 1.25 41.5Z"/><path class="tip-lead" d="M13.1 16.4 18.75 22 13.1 27.6Z"/></svg></span></a></p>
               </div>
             </div>
           </article>
@@ -704,18 +708,49 @@ a:focus-visible { outline: 2.5px solid var(--navy); outline-offset: 2px; }
     <div class="wrap">
       <h2 id="paperbacks-title">Paperback editions.</h2>
       <p>Printed and shipped by Amazon. Digital editions stay on Gumroad and Payhip.</p>
-      <div class="paperback-feature">
+      <div class="paperbacks-grid">
+      <article class="paperback-card">
         <img src="assets/img/calm-within.webp" width="900" height="1165" alt="Paperback cover of The Calm Within" loading="lazy">
-        <div>
-          <h3>The Calm Within</h3>
-          <span class="kdp-label">Amazon KDP paperback</span>
-          <p>146 pages. 6 by 9 inches. A guide to autism care.</p>
-          <p>Paperback <strong>$15.99</strong></p>
-          <p><a class="ghost-btn" href="https://www.amazon.com/dp/B0HV6NDYQH" target="_blank" rel="noopener">Buy on Amazon</a></p>
-          <p>Also on Kindle: <a href="https://www.amazon.com/dp/B0HV6N5JRZ" target="_blank" rel="noopener">Kindle edition</a>.</p>
-        </div>
+        <h3>The Calm Within</h3>
+        <span class="kdp-label">Amazon KDP paperback</span>
+        <p>146 pages. 6 by 9 inches. A guide to autism care.</p>
+        <p>Paperback <strong>$15.99</strong></p>
+        <p><a class="ghost-btn" href="https://www.amazon.com/dp/B0HV6NDYQH" target="_blank" rel="noopener">Buy on Amazon</a></p>
+        <p>Also on Kindle: <a href="https://www.amazon.com/dp/B0HV6N5JRZ" target="_blank" rel="noopener">Kindle edition</a>.</p>
+      </article>
+      <article class="paperback-card">
+        <img src="assets/img/workbook-60.webp" width="900" height="1165" alt="Paperback cover of My Big Activity Workbook" loading="lazy">
+        <h3>My Big Activity Workbook</h3>
+        <span class="kdp-label">Amazon KDP paperback</span>
+        <p>60 pages. 8.5 by 11 inches. Ages 3 to 6.</p>
+        <p>Paperback <strong>$7.99</strong></p>
+        <p><a class="ghost-btn" href="https://www.amazon.com/dp/B0HXRM9CFJ" target="_blank" rel="noopener">Buy on Amazon</a></p>
+      </article>
+      <article class="paperback-card">
+        <img src="assets/img/christmas-24.webp" width="900" height="1170" alt="Paperback cover of Christmas Party Games" loading="lazy">
+        <h3>Christmas Party Games</h3>
+        <span class="kdp-label">Amazon KDP paperback</span>
+        <p>24 pages. Ages 8 and up. Fifteen games with rules, answer keys and score sheets.</p>
+        <p>Paperback <strong>$9.99</strong></p>
+        <p><a class="ghost-btn" href="https://www.amazon.com/dp/B0HXRSWFRL" target="_blank" rel="noopener">Buy on Amazon</a></p>
+      </article>
+      <article class="paperback-card">
+        <img src="assets/img/wordsearch-adults.webp" width="900" height="1164" alt="Paperback cover of Large Print Word Search for Adults" loading="lazy">
+        <h3>Large Print Word Search for Adults</h3>
+        <span class="kdp-label">Amazon KDP paperback</span>
+        <p>138 pages. 8.5 by 11 inches.</p>
+        <p>Paperback <strong>$9.99</strong></p>
+        <p><a class="ghost-btn" href="https://www.amazon.com/dp/B0HXRNQ1V4" target="_blank" rel="noopener">Buy on Amazon</a></p>
+      </article>
+      <article class="paperback-card">
+        <img src="assets/img/wordsearch-seniors.webp" width="900" height="1164" alt="Paperback cover of Large Print Word Search for Seniors" loading="lazy">
+        <h3>Large Print Word Search for Seniors</h3>
+        <span class="kdp-label">Amazon KDP paperback</span>
+        <p>138 pages. 8.5 by 11 inches.</p>
+        <p>Paperback <strong>$9.99</strong></p>
+        <p><a class="ghost-btn" href="https://www.amazon.com/dp/B0HXRRKQVW" target="_blank" rel="noopener">Buy on Amazon</a></p>
+      </article>
       </div>
-      <p class="kdp-next">More paperbacks are in preparation.</p>
     </div>
   </section>
 
