@@ -33,6 +33,7 @@ GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lo
 - Three Lies and a Snack (64pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/qtxzsc)
 - The Last Letter Loses (64pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/emvyj)
 - Codes and Ciphers for Kids (56pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/siaurb)
+- The Book of Broken Puzzles (48pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/mldmd)
 
 ## Links
 
