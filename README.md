@@ -35,6 +35,7 @@ GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lo
 - Codes and Ciphers for Kids (56pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/siaurb)
 - The Book of Broken Puzzles (48pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/mldmd)
 - Dot-to-Dot: Animals That Are Up to Something (48pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/aboago)
+- The 10-Second Quiz Book (64pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/sjyiny)
 
 ## Links
 
