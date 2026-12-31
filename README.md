@@ -31,9 +31,11 @@ GitHub Pages remains available as a fallback at <https://airepzwork.github.io/lo
 - The Big Book of Tiny Jobs (48pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/ztuded)
 - Mazes for the Very Bored (56pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/lwfgen)
 - Three Lies and a Snack (64pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/qtxzsc)
-- The Last Letter Loses (64pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/emvyj)
-- Codes and Ciphers for Kids (56pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/siaurb)
-- The Book of Broken Puzzles (48pp, PDF), $4.99: [Gumroad](https://lockwoodmedia.gumroad.com/l/mldmd)
+- The Last Letter Loses (64pp, PDF), $4.99: [Payhip](https://payhip.com/b/1QZJX) · [Gumroad](https://lockwoodmedia.gumroad.com/l/emvyj)
+- Codes and Ciphers for Kids (56pp, PDF), $4.99: [Payhip](https://payhip.com/b/oY3pZ) · [Gumroad](https://lockwoodmedia.gumroad.com/l/siaurb)
+- The Book of Broken Puzzles (48pp, PDF), $4.99: [Payhip](https://payhip.com/b/3Mcnm) · [Gumroad](https://lockwoodmedia.gumroad.com/l/mldmd)
+- Dot-to-Dot: Animals That Are Up to Something (48pp, PDF), $4.99: [Payhip](https://payhip.com/b/H974G) · [Gumroad](https://lockwoodmedia.gumroad.com/l/aboago)
+- The 10-Second Quiz Book (64pp, PDF), $4.99: [Payhip](https://payhip.com/b/L4mI7) · [Gumroad](https://lockwoodmedia.gumroad.com/l/sjyiny)
 
 ## Links
 
